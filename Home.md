@@ -45,6 +45,7 @@ Güç Kaynağı	| Micro USB çıkışından güç alır.
 
 
 # NodeRED
+
 Node-RED, IoT uygulamaları için tasarlanmış açık kaynaklı bir programlama aracıdır. Kullanım kolaylığı, esneklik ve çok yönlülük gibi bir dizi avantaj sunar.
 Node-RED'in ana faydalarından biri kullanım kolaylığıdır. Bu programlama aracı, kullanıcı dostu olacak şekilde tasarlanmıştır ve programlama deneyimi çok az olan veya hiç olmayan kişiler tarafından kullanılabilir. Node-RED, kullanıcıların yazılım bileşenlerini sürükleyip bırakmasına izin vererek karmaşık akışlar oluşturmayı kolaylaştıran görsel bir programlama arabirimi sağlar.
 Node-RED ayrıca oldukça esnek ve çok yönlüdür. Bir dizi programlama dilini destekler ve çeşitli cihaz ve hizmetleri entegre etmek için kullanılabilir. Bu, onu karmaşık IoT uygulamaları geliştirmek isteyenler için önemli bir araç haline getirir. 
@@ -72,6 +73,7 @@ Echer uygulamasını açıyoruz. Daha sonra “Flash from file” düğmesine t�
 ## Orange Pi Zero'yu Başlatma
 Armbian görüntüsü SD karta yazdırıldığında, artık SD kartı Orange Pi Zero'nun microSD kart yuvasına takabilirsiniz. Kartı microUSB portundan bilgisayarımıza bağlıyoruz. Bu usb portundan hem kartımızı besliyor hem de haberleşiyor olacağız.
 Bilgisayarımızdan bir terminal programını açarak seri port üzerinden kartımıza bağlanıyoruz. Ben kullanım kolaylığı açısından Tera Term programını kullanmayı tercih ediyorum. Seri portu açtığımızda aşağıdaki gibi bir ekran karşımıza çıkıyor.
+
 ![image](https://user-images.githubusercontent.com/35852515/235507352-a58b05c3-b137-4bcc-97d7-95b124e58647.png)
 
 Kurulum sürecini tamamlamak için ekrandaki talimatları izliyoruz. İlk olarak root şifresini belirlememiz gerekiyor. Daha sonra sırasıyla kullanıcı adı, kullanıcı şifresi ve sahip adı bilgilerini giriyoruz. Son olarak açılan wifi listesinden kendi ağımızı seçip ağ şifresini giriyoruz. 
@@ -79,6 +81,7 @@ Kurulum sürecini tamamlamak için ekrandaki talimatları izliyoruz. İlk olarak
 ![image](https://user-images.githubusercontent.com/35852515/235507415-b0154f4e-862c-430f-bcc0-25cd91064094.png)
 
 Kurulumu tamamlamış olduk. Konsol ekranımız aşağıdaki gibi görünüyor. Artık nodered kurulumuna geçebiliriz.
+
 ![image](https://user-images.githubusercontent.com/35852515/235507479-83c7e22f-0644-4fa9-9956-ef270d3694dd.png)
 
 # Node-RED'i Orange Pi Zero'ya Kurmak
@@ -116,6 +119,7 @@ node-red-start
  ```
 
  # NodeRED'de KNX Kontrolü Nasıl Oluşturulur
+
 Node-RED üzerinde bir KNX kontrolü oluşturma adımları şunlardır:
  
 
@@ -143,6 +147,7 @@ KNX kontrol kütüphanesini kurduktan sonra, kullanıcılar bunları Node-RED ak
 Kullanıcıların, akışa eklenen KNX kontrol noktalarını KNX sistemlerine bağlanacak şekilde yapılandırması gerekmektedir. Bunun için;
 
 Kontrol noktalarına çift tıklanarak, konfigürasyon penceresi açılır.
+
 ![image](https://github.com/leventDgn/NodeRED_KNX_control/assets/35852515/dccd5e35-ee98-4a95-b070-4c88c5ebf142)
 
 Gateway kısmından KNX bus’a bağlanılacak KNXIP gateway seçilir. Daha sonra telegramın gönderileceği grup adresi ve Telegramın Data tipi(Datapoin) seçilirek. Done tuşuna basılır.
