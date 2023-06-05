@@ -66,6 +66,7 @@ Armbian görüntü dosyasını indirdikten sonra, SD kartınızı hazırlamanız
 Şimdi, Armbian görüntü dosyasını SD karta yazmanız gerekecek. Bunu yapmak için ben Etcher adında bir uygulama kullandım. Bu uygulamayı https://etcher.download/download-etcher/ adresinden indirebilirsiniz.
 Echer uygulamasını açıyoruz. Daha sonra “Flash from file” düğmesine tıklayıp indirmiş olduğumuz Armbian imajını seçiyoruz. Yükleme yapacağımız SD kartı seçip "Flash!" butonuna basıp yazma işleminin tamamlanmasını bekliyoruz.
 
+
 ![image](https://user-images.githubusercontent.com/35852515/235507244-afbe57c4-d078-4b20-a43b-e3af8136196d.png)
 
 
