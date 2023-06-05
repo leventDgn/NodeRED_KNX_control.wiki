@@ -206,10 +206,10 @@ Aşağıdaki resimde gösterildiği gibi KNX sistemi koridor, oturma odası ve y
 
 Projenin bağlantı şeması oluşturulduktan sonra KNX cihazlar panoya yerleştirilerek fiziksel bağlantılar yapılır. 
 
+![image](https://github.com/leventDgn/NodeRED_KNX_control/assets/35852515/39d224f3-8fd9-4857-b77e-deb069bd0a87)
 
-![image](https://github.com/leventDgn/NodeRED_KNX_control/assets/35852515/e0fb820b-aa52-43cf-abdc-57f096358a19)
+![image](https://github.com/leventDgn/NodeRED_KNX_control/assets/35852515/87eab6ef-32a5-48b2-9767-98c0511a7066)
 
-![image](https://github.com/leventDgn/NodeRED_KNX_control/assets/35852515/290f384e-4ceb-4ce1-a367-b46e38bb38b9)
 
 Artık herhangi bir akıllı cihazdan node-RED ara yüzüne girilerek evimizdeki tüm cihazları kontrol edebiliriz.
 
