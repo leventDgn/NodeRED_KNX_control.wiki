@@ -204,6 +204,14 @@ Aşağıdaki resimde gösterildiği gibi KNX sistemi koridor, oturma odası ve y
 
 ![image](https://github.com/leventDgn/NodeRED_KNX_control/assets/35852515/53c9dfd9-904b-44e5-bd08-9be233cff123)
 
+Projenin bağlantı şeması oluşturulduktan sonra KNX cihazlar panoya yerleştirilerek fiziksel bağlantılar yapılır. 
+
+
+![image](https://github.com/leventDgn/NodeRED_KNX_control/assets/35852515/e0fb820b-aa52-43cf-abdc-57f096358a19)
+
+![image](https://github.com/leventDgn/NodeRED_KNX_control/assets/35852515/290f384e-4ceb-4ce1-a367-b46e38bb38b9)
+
+Artık herhangi bir akıllı cihazdan node-RED ara yüzüne girilerek evimizdeki tüm cihazları kontrol edebiliriz.
 
 # Sonuç
 Sonuç olarak, çok uygun maliyetlerde olan Orange Pi Zero tek kartlı bilgisayar üzerine Armbian işletim sistemini kurduk. Ve Node-RED ile çok kullanışlı ve kurulumu kolay bir ara yüz tasarımı yaparak hayata geçirdik. Buda bize Node-RED üzerinde bir KNX kontrolü oluşturmanın, evdeki bir dizi farklı cihazı otomatikleştirmenin ve kontrol etmenin kolay ve kullanışlı bir yolu olduğunu gösterdi.
