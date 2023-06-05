@@ -19,6 +19,7 @@ Orange Pi Zero, Raspberry Pi'ye benzeyen tek kartlı bir bilgisayardır. Ev otom
 Orange Pi Zero'nun ana avantajlarından biri düşük maliyetli olmasıdır. Bu cihaz, piyasadaki diğer tek kartlı bilgisayarlardan önemli ölçüde daha ucuzdur. Bu sayede düşük bütçeli projeler için uygun bir seçenek haline gelir. Ek olarak, Orange Pi Zero'nun küçük boyutu, çeşitli ortamlarda taşınmasını ve kullanılmasını kolaylaştırır. 
 Orange Pi Zero'nun bir diğer avantajı da güçlü performansıdır. Küçük boyutuna rağmen, bu cihaz bir dizi uygulamayı çalıştırabilir ve karmaşık görevleri kolaylıkla yerine getirebilir. Güçlü performansı, onu yüksek performanslı tek kartlı bir bilgisayar arayanlar için ideal bir seçim haline getirir. İster bir IoT projesi geliştiriyor, ister bir robot inşa ediyor olun, Orange Pi Zero tüm bu işlerin üstesinden kolayca gelebilecek kabiliyettedir.
 
+
 Detaylı Özellikler
 
  Özellik | #Açıklama |
@@ -59,12 +60,14 @@ Armbian'ı Orange Pi Zero'nuza kurmanın ilk adımı, uygun görüntü dosyasın
 
 ![image](https://user-images.githubusercontent.com/35852515/235507154-2ba76057-1dd5-4630-a309-8ad735d1369a.png)
 
+
 ## SD Kartı Hazırlama
 Armbian görüntü dosyasını indirdikten sonra, SD kartınızı hazırlamanız gerekecektir. En az 8 GB kapasiteli bir microSD karta ihtiyacınız olacak. SD kartı bilgisayarımızın kart okuyucu bölümüne takıyoruz.
 Şimdi, Armbian görüntü dosyasını SD karta yazmanız gerekecek. Bunu yapmak için ben Etcher adında bir uygulama kullandım. Bu uygulamayı https://etcher.download/download-etcher/ adresinden indirebilirsiniz.
 Echer uygulamasını açıyoruz. Daha sonra “Flash from file” düğmesine tıklayıp indirmiş olduğumuz Armbian imajını seçiyoruz. Yükleme yapacağımız SD kartı seçip "Flash!" butonuna basıp yazma işleminin tamamlanmasını bekliyoruz.
 
 ![image](https://user-images.githubusercontent.com/35852515/235507244-afbe57c4-d078-4b20-a43b-e3af8136196d.png)
+
 
 ## Orange Pi Zero'yu Başlatma
 Armbian görüntüsü SD karta yazdırıldığında, artık SD kartı Orange Pi Zero'nun microSD kart yuvasına takabilirsiniz. Kartı microUSB portundan bilgisayarımıza bağlıyoruz. Bu usb portundan hem kartımızı besliyor hem de haberleşiyor olacağız.
@@ -79,6 +82,7 @@ Kurulumu tamamlamış olduk. Konsol ekranımız aşağıdaki gibi görünüyor. 
 
 # Node-RED'i Orange Pi Zero'ya Kurmak
 Node-RED'i bir Orange Pi Zero'ya kurmak istiyorsanız, doğru yere geldiniz. Node-RED, cihazlarınız için kolay ve hızlı bir şekilde uygulamalar oluşturmanıza olanak tanıyan Nesnelerin İnterneti (IoT) için tasarlanmış açık kaynaklı bir programlama aracıdır. Bu yazımızda, Orange Pi Zero üzerinde Node-RED kurulum adımlarını izleyeceğiz.
+
 
 ## Node-RED nedir?
 Node-RED, IoT uygulamaları için tasarlanmış akış tabanlı bir programlama aracıdır. Farklı görevleri gerçekleştiren önceden oluşturulmuş kod parçaları olan düğümleri bağlamayı ve yapılandırmayı kolaylaştıran web tarayıcısı tabanlı bir düzenleyici kullanır. Node-RED ile çok fazla kod yazmak zorunda kalmadan IoT cihazlarınız için hızlı bir şekilde prototip oluşturabilir ve uygulamalar geliştirebilirsiniz.
@@ -109,9 +113,11 @@ node-red-start
  ```
  sudo systemctl enable nodered.service
  ```
+
  # NodeRED'de KNX Kontrolü Nasıl Oluşturulur
 Node-RED üzerinde bir KNX kontrolü oluşturma adımları şunlardır:
  
+
 ## 1. Adım: KNX Kontrol Kütüphanelerini Kurma
 
 Node-RED üzerinde bir KNX kontrolü oluşturmanın ilk adımı, tasarıma KNX kontrol noktalarını eklemektir. Bu kontrol noktaları, kullanıcıların KNX sisteminden veri gönderip almasına izin verir. KNX kontrol noktalarını ekleyebilmek için KNX Kontrol kütüphanesini kurmak gerekir. 
@@ -130,6 +136,7 @@ KNX kontrol kütüphanesini kurduktan sonra, kullanıcılar bunları Node-RED ak
 
  ![image](https://github.com/leventDgn/NodeRED_KNX_control/assets/35852515/37a0183e-7902-424f-89f9-f876bd5f162a)
 
+
 ## 3. Adım: KNX Kontrol Noktalarını Yapılandırın
 
 Kullanıcıların, akışa eklenen KNX kontrol noktalarını KNX sistemlerine bağlanacak şekilde yapılandırması gerekmektedir. Bunun için;
@@ -139,23 +146,29 @@ Kontrol noktalarına çift tıklanarak, konfigürasyon penceresi açılır.
 
 Gateway kısmından KNX bus’a bağlanılacak KNXIP gateway seçilir. Daha sonra telegramın gönderileceği grup adresi ve Telegramın Data tipi(Datapoin) seçilirek. Done tuşuna basılır.
 
+
 ## 4. Adım: Kontrol Arayüz Kütüphanesinin Yüklenmesi
 
 Kontrol noktalarını ekleyebilmek için 1. Adımda olduğu gibi Node-RED Palet Yöneticisine gidilir(Menü-->Settings-->Palette) ve " node-red-dashboard" için arama yapılır. Listeden “node-red- dashboard” kütüphanesi seçilerek yüklenir.
 
 ![image](https://github.com/leventDgn/NodeRED_KNX_control/assets/35852515/31300b83-56d7-49c9-b9de-64fcd90153ab)
 
+
 ## 5. Adım: Kontrol Ara Yüzünün Oluşturulması
 
 Kullanıcılar KNX sistemleri için bir kontrol arabirimi oluşturabilir. Akış tuvaline anahtarlar, kaydırıcılar ve düğmeler gibi kontrol noktaları eklenerek ardından bunlar KNX kontrol noktalarına bağlanabilir. 
-![image](https://github.com/leventDgn/NodeRED_KNX_control/assets/35852515/6f0aad91-8239-4188-8b6c-15fc9a0cc4be)
+
 ![image](https://github.com/leventDgn/NodeRED_KNX_control/assets/35852515/e4fd27ce-709f-4260-a0ec-848cf1b6c833)
+
+![image](https://github.com/leventDgn/NodeRED_KNX_control/assets/35852515/6f0aad91-8239-4188-8b6c-15fc9a0cc4be)
+
 
 ## 6. Adım: Geribildirim Mekanizmasının Oluşturulması
 
 KNX sistemlerde bir Telegram gönderildikten sonra bu Telegram’ın işlenip işlenmediği, ya da işlendikten sonraki güncel değeri Geribildirim Grup adresine gönderilir. Bu geri bildirim mekanizması sayesinde bir KNX noktası birden fazla kontrol cihazı tarafından kontrol edilebilir. Ve herhangi bir kontrol cihazı son cihazın durumunu güncellediğinde diğer kontrol cihazlarında da ilgili cihazın durumu güncellenir. 
 
 ![image](https://github.com/leventDgn/NodeRED_KNX_control/assets/35852515/dfa9337c-9cf7-4b84-8bc2-8efbce1b4fb6)
+
 
 ## 7. Adım: Geribildirim Mekanizmasının Oluşturulması
 
@@ -167,17 +180,20 @@ Kontrolleri gruplara ayırmak için kontrol akışa eklendikten sonra, kontrol �
 
 ![image](https://github.com/leventDgn/NodeRED_KNX_control/assets/35852515/f0a6e6ba-ab9f-4b2b-8db1-a035c17ceb52)
 
+
 ## 8. Adım: Farklı Akışların Oluşturulması
 
 Node-RED içerisindeki görsel programlama akışlarının daha okunabilir olması için farklı akış sayfaları ouşturulabilir. Akışlar farklı sayfalarda olsa da UI tarafında görünümde herhangi bir değişiklik olmaz. Yeni bir akış eklemek için MenüFlowsAdd menüsüne tıklanarak yeni bir akış oluşturulur.
 
 ![image](https://github.com/leventDgn/NodeRED_KNX_control/assets/35852515/c39e66c8-28fc-4bd0-969e-dd605dc768b1)
 
+
 ## 9. Adım: KNX Sisteminin Kurulumu
 
 Aşağıdaki resimde gösterildiği gibi KNX sistemi koridor, oturma odası ve yatak odası olarak kurulmuştur. Koridorda evin genel ısıtma sistemini kontrol eden 1 termostat, 1 de aydınlatma konumlandırılmıştır. Ayrıca koridorda ki aydınlatmaları kontrol eden 2 çift anahtar, ayrıca senaryoları aktif eden bir çift anahtar konumlandırıldı. Oturma odasında ise 3 aydınlatma, bir perde kontrolü ve bunları kontrol etmek için 4 çift anahtar konumlandırıldı. Yatak odasında ise 2 aydınlatma, bir perde ve bunların kontrolü için 3 çift anahtar konumlandırıldı. Ayrıca sistemin enerjisini sağlamak için bir KNX power supply, Merkezi kontrol birimi olan orange pi ile bağlantı kurabilmek için bir KNXIP gateway kullanılmıştır.
 
 ![image](https://github.com/leventDgn/NodeRED_KNX_control/assets/35852515/53c9dfd9-904b-44e5-bd08-9be233cff123)
+
 
 # Sonuç
 Sonuç olarak, çok uygun maliyetlerde olan Orange Pi Zero tek kartlı bilgisayar üzerine Armbian işletim sistemini kurduk. Ve Node-RED ile çok kullanışlı ve kurulumu kolay bir ara yüz tasarımı yaparak hayata geçirdik. Buda bize Node-RED üzerinde bir KNX kontrolü oluşturmanın, evdeki bir dizi farklı cihazı otomatikleştirmenin ve kontrol etmenin kolay ve kullanışlı bir yolu olduğunu gösterdi.
