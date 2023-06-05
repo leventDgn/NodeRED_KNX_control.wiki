@@ -94,25 +94,27 @@ Node-RED, IoT uygulamaları için tasarlanmış akış tabanlı bir programlama 
 ## Node-RED'i Orange Pi Zero'ya Kurmak
 Node-RED'i Orange Pi Zero'ya kurmak için şu adımları izlemeniz gerekir:
 
-1.	Öncelikle Orange Pi Zero'nuzu internete bağlamanız gerekiyor. Bunu bir ethernet kablosu bağlayarak veya bir Wi-Fi bağlantısı kurarak yapabilirsiniz.
-2.	Ardından, Orange Pi Zero'nuzda bir terminal penceresi açmanız gerekir.
-3.	Node-RED'i yüklemek için aşağıdaki komutu çalıştırın, bu scriptt ilgili linkten node-RED’i indirip kuracaktır. 
+**1.**	Öncelikle Orange Pi Zero'nuzu internete bağlamanız gerekiyor. Bunu bir ethernet kablosu bağlayarak veya bir Wi-Fi bağlantısı kurarak yapabilirsiniz.
+
+**2.**	Ardından, Orange Pi Zero'nuzda bir terminal penceresi açmanız gerekir.
+
+**3.**	Node-RED'i yüklemek için aşağıdaki komutu çalıştırın, bu scriptt ilgili linkten node-RED’i indirip kuracaktır. 
  ```
 bash <(curl -sL https://raw.githubusercontent.com/node-red/linux-installers/master/deb/update-nodejs-and-nodered)
  ```
 Diğer node-RED yükleme yöntemleri için aşağıdaki adrese bakabilirsiniz.
 https://nodered.org/docs/getting-started/local
 
-4.	Node-RED kurulduktan sonra, aşağıdaki komutu çalıştırarak başlatabilirsiniz:
+**4.**	Node-RED kurulduktan sonra, aşağıdaki komutu çalıştırarak başlatabilirsiniz:
 
  ```
 node-red-start
  ```
 
-5.	Bir web tarayıcısı açın ve Node-RED editörüne erişmek için http://YourOrangePiZeroIPAddress:1880` adresine gidin. NodeRED editörü aşağıdaki gibi açılacaktır.
+**5.**	Bir web tarayıcısı açın ve Node-RED editörüne erişmek için http://YourOrangePiZeroIPAddress:1880` adresine gidin. NodeRED editörü aşağıdaki gibi açılacaktır.
 ![image](https://user-images.githubusercontent.com/35852515/235507645-73ab052c-e2ab-4bc5-9ac3-7e5fed78b2af.png)
  
- 6.	Opi’yi resetlediğimizde nodeRED otomatik olarak başlamıyor bu problemi çözmek için aşağıdaki komutla nodeRED servisini enable etmemiz gerekiyor.
+** 6.**	Opi’yi resetlediğimizde nodeRED otomatik olarak başlamıyor bu problemi çözmek için aşağıdaki komutla nodeRED servisini enable etmemiz gerekiyor.
  
  ```
  sudo systemctl enable nodered.service
