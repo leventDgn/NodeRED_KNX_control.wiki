@@ -204,7 +204,12 @@ Aşağıdaki resimde gösterildiği gibi KNX sistemi koridor, oturma odası ve y
 
 ![image](https://github.com/leventDgn/NodeRED_KNX_control/assets/35852515/53c9dfd9-904b-44e5-bd08-9be233cff123)
 
-Projenin bağlantı şeması oluşturulduktan sonra KNX cihazlar panoya yerleştirilerek fiziksel bağlantılar yapılır. 
+Projenin bağlantı şeması oluşturulduktan bu şemaya göre KNX cihazları ETS programı yardımıyla ayrı ayrı configüre edilip adreslenir.
+
+![image](https://github.com/leventDgn/NodeRED_KNX_control/assets/35852515/5b907800-5cf7-40a2-9f17-f1d7630a7634)
+
+
+Daha sonra KNX cihazlar panoya yerleştirilerek fiziksel bağlantılar yapılır. Fiziksel bağlantılar tamamlandıktan sonra ETS programıyla konfigürasyonlar hatta bağlı olan cihazlara KNX bus üzerinden tek tek yüklenir. Standart gereği her cihaz üzerinde bir adet programlama butonu yer almaktadır. Programla yapabilmek için programlanacak cihaz üzerindeki programlama butonuna basmak gerekmektedir. 
 
 ![image](https://github.com/leventDgn/NodeRED_KNX_control/assets/35852515/44a6188e-699d-4af1-9999-c0c8538357e1)
 
