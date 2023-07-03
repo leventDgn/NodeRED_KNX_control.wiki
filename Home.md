@@ -1,10 +1,10 @@
-# Node RED Tabanlı Ev Otomasyon Sistemi
+# Node-RED Tabanlı Ev Otomasyon Sistemi
 
 KNX ev otomasyon sistemlerinde ev otomasyon sistemini internete açmak, çeşitli senaryolar oluşturmak için çeşitli firmaların geliştirmiş olduğu Touch paneller kullanılmaktadır. Bu touch paneller genelde 7 ila 10 inç büyüklüğünde bir ekrana sahip üzerinde Android ya da Linux işletim sistemleri koşan cihazlardır. Touch paneller genelde ithal ürünlerdir yine Türk markası ile piyasaya sürülen ürünlerde ODM olarak yabancı üreticiler tarafından ürettirilmektedir. Bu sebeple bu cihazlar birçok kullanıcı için ulaşılabilir değildir. Bu cihazların fiyatları 750 Eurolar mertebesinden başlamaktadır. Ayrıca üzerindeki ekran ve güçlü donanım da cihazların fiyatlarının çok yukarılara çıkmasına sebep olmaktadır. 
 
 Bu projede önermiş olduğumuz sistemle düşük maliyetli bir ev otomasyon merkez kumandası gerçekleştirilmektedir. Bu ürünü gerçekleştirebilmek için ürün maliyetini arttıran kalemler üzerinde tek tek düşünüldü. Cihazın mevcut fonksiyonlarını azaltmadan uygun maliyetli bir ürün tasarlayabilmek için cihaz üzerindeki ekrandan feragat edildi. Bu ekran yerine zaten herkesin sahip olduğu akıllı cihazlar ile görselleştirme yoluna gidildi.
 
-Bu projenin temel amacı, yüksek maliyetli ev otomasyon merkezi kontrol birimlerine düşük maliyetli bir alternatif sunmaktır. Bu proje ile Orange Pi Zero üzerinde koşan nodeRED tabanlı bir uygulama tasarlanacaktır. Bu uygulama akıllı evlerde kullanılan touch panellere düşük maliyetli bir alternatif oluşturacaktır. Bu ürün sayesinde ev otomasyon sistemleri insanlar için bir lüks olmaktan çıkıp daha ulaşılabilir bir hale gelecektir. Aşağıdaki resimde sistemin blok diyagramı görülmektedir.
+Bu projenin temel amacı, yüksek maliyetli ev otomasyon merkezi kontrol birimlerine düşük maliyetli bir alternatif sunmaktır. Bu proje ile Orange Pi Zero üzerinde koşan node-RED tabanlı bir uygulama tasarlanacaktır. Bu uygulama akıllı evlerde kullanılan touch panellere düşük maliyetli bir alternatif oluşturacaktır. Bu ürün sayesinde ev otomasyon sistemleri insanlar için bir lüks olmaktan çıkıp daha ulaşılabilir bir hale gelecektir. Aşağıdaki resimde sistemin blok diyagramı görülmektedir.
 
 ![image](https://user-images.githubusercontent.com/35852515/235485711-d91e675e-9cc4-42dc-a9fc-bf70b39eb531.png)
 
@@ -44,7 +44,7 @@ Güç Kaynağı	| Micro USB çıkışından güç alır.
 Ürün Boyutları ve Ağırlığı |	48mm x 46mm – 22gr
 
 
-## NodeRED
+## Node-RED
 
 Node-RED, IoT uygulamaları için tasarlanmış açık kaynaklı bir programlama aracıdır. Kullanım kolaylığı, esneklik ve çok yönlülük gibi bir dizi avantaj sunar.
 Node-RED'in ana faydalarından biri kullanım kolaylığıdır. Bu programlama aracı, kullanıcı dostu olacak şekilde tasarlanmıştır ve programlama deneyimi çok az olan veya hiç olmayan kişiler tarafından kullanılabilir. Node-RED, kullanıcıların yazılım bileşenlerini sürükleyip bırakmasına izin vererek karmaşık akışlar oluşturmayı kolaylaştıran görsel bir programlama arabirimi sağlar.
@@ -80,7 +80,7 @@ Kurulum sürecini tamamlamak için ekrandaki talimatları izliyoruz. İlk olarak
 
 ![image](https://user-images.githubusercontent.com/35852515/235507415-b0154f4e-862c-430f-bcc0-25cd91064094.png)
 
-Kurulumu tamamlamış olduk. Konsol ekranımız aşağıdaki gibi görünüyor. Artık nodered kurulumuna geçebiliriz.
+Kurulumu tamamlamış olduk. Konsol ekranımız aşağıdaki gibi görünüyor. Artık node-RED kurulumuna geçebiliriz.
 
 ![image](https://user-images.githubusercontent.com/35852515/235507479-83c7e22f-0644-4fa9-9956-ef270d3694dd.png)
 
@@ -105,18 +105,18 @@ https://nodered.org/docs/getting-started/local
 node-red-start
  ```
 
-**5.**	Bir web tarayıcısı açın ve Node-RED editörüne erişmek için http://YourOrangePiZeroIPAddress:1880` adresine gidin. NodeRED editörü aşağıdaki gibi açılacaktır.
+**5.**	Bir web tarayıcısı açın ve Node-RED editörüne erişmek için http://YourOrangePiZeroIPAddress:1880` adresine gidin. Node-RED editörü aşağıdaki gibi açılacaktır.
 
 ![image](https://user-images.githubusercontent.com/35852515/235507645-73ab052c-e2ab-4bc5-9ac3-7e5fed78b2af.png)
 
  
- **6.** Opi’yi resetlediğimizde nodeRED otomatik olarak başlamıyor bu problemi çözmek için aşağıdaki komutla nodeRED servisini enable etmemiz gerekiyor.
+ **6.** Opi’yi resetlediğimizde node-RED otomatik olarak başlamıyor bu problemi çözmek için aşağıdaki komutla node-RED servisini enable etmemiz gerekiyor.
  
  ```
  sudo systemctl enable nodered.service
  ```
 
- # NodeRED'de KNX Kontrolü Nasıl Oluşturulur
+ # Node-RED'de KNX Kontrolü Nasıl Oluşturulur
 
 Node-RED üzerinde bir KNX kontrolü oluşturma adımları şunlardır:
  
