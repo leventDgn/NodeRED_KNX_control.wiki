@@ -180,7 +180,7 @@ KNX sistemlerde bir Telegram gönderildikten sonra bu Telegram’ın işlenip i�
 ![image](https://github.com/leventDgn/NodeRED_KNX_control/assets/35852515/dfa9337c-9cf7-4b84-8bc2-8efbce1b4fb6)
 
 
-## 7. Adım: Geribildirim Mekanizmasının Oluşturulması
+## 7. Adım: Kontrol Gruplarının Oluşturulması
 
 Aşağıdaki resimde görüldüğü gibi kontrolleri farklı gruplara atayarak hep daha estetik bir görsel hem de kolay erişilebilir hale getirebiliriz. Bunun için node-RED akışları gruplara ayırmak gerekir.
 
