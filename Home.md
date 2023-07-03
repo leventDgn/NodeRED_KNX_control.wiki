@@ -146,7 +146,7 @@ KNX kontrol kütüphanesini kurduktan sonra, kullanıcılar bunları Node-RED ak
  ![image](https://github.com/leventDgn/NodeRED_KNX_control/assets/35852515/37a0183e-7902-424f-89f9-f876bd5f162a)
 
 
-## 3. Adım: KNX Kontrol Noktalarını Yapılandırın
+## 3. Adım: KNX Kontrol Noktalarını Yapılandırma
 
 Kullanıcıların, akışa eklenen KNX kontrol noktalarını KNX sistemlerine bağlanacak şekilde yapılandırması gerekmektedir. Bunun için;
 
@@ -157,14 +157,14 @@ Kontrol noktalarına çift tıklanarak, konfigürasyon penceresi açılır.
 Gateway kısmından KNX bus’a bağlanılacak KNXIP gateway seçilir. Daha sonra telegramın gönderileceği grup adresi ve Telegramın Data tipi(Datapoin) seçilirek. Done tuşuna basılır.
 
 
-## 4. Adım: Kontrol Arayüz Kütüphanesinin Yüklenmesi
+## 4. Adım: Kontrol Arayüz Kütüphanesini Yükleme
 
 Kontrol noktalarını ekleyebilmek için 1. Adımda olduğu gibi Node-RED Palet Yöneticisine gidilir(Menü-->Settings-->Palette) ve " node-red-dashboard" için arama yapılır. Listeden “node-red- dashboard” kütüphanesi seçilerek yüklenir.
 
 ![image](https://github.com/leventDgn/NodeRED_KNX_control/assets/35852515/31300b83-56d7-49c9-b9de-64fcd90153ab)
 
 
-## 5. Adım: Kontrol Ara Yüzünün Oluşturulması
+## 5. Adım: Kontrol Ara Yüzünü Oluşturma
 
 Kullanıcılar KNX sistemleri için bir kontrol arabirimi oluşturabilir. Akış tuvaline anahtarlar, kaydırıcılar ve düğmeler gibi kontrol noktaları eklenerek ardından bunlar KNX kontrol noktalarına bağlanabilir. 
 
@@ -173,14 +173,14 @@ Kullanıcılar KNX sistemleri için bir kontrol arabirimi oluşturabilir. Akış
 ![image](https://github.com/leventDgn/NodeRED_KNX_control/assets/35852515/6f0aad91-8239-4188-8b6c-15fc9a0cc4be)
 
 
-## 6. Adım: Geribildirim Mekanizmasının Oluşturulması
+## 6. Adım: Geribildirim Mekanizmasını Oluşturma
 
 KNX sistemlerde bir Telegram gönderildikten sonra bu Telegram’ın işlenip işlenmediği, ya da işlendikten sonraki güncel değeri Geribildirim Grup adresine gönderilir. Bu geri bildirim mekanizması sayesinde bir KNX noktası birden fazla kontrol cihazı tarafından kontrol edilebilir. Ve herhangi bir kontrol cihazı son cihazın durumunu güncellediğinde diğer kontrol cihazlarında da ilgili cihazın durumu güncellenir. 
 
 ![image](https://github.com/leventDgn/NodeRED_KNX_control/assets/35852515/dfa9337c-9cf7-4b84-8bc2-8efbce1b4fb6)
 
 
-## 7. Adım: Kontrol Gruplarının Oluşturulması
+## 7. Adım: Kontrol Gruplarını Oluşturma
 
 Aşağıdaki resimde görüldüğü gibi kontrolleri farklı gruplara atayarak hep daha estetik bir görsel hem de kolay erişilebilir hale getirebiliriz. Bunun için node-RED akışları gruplara ayırmak gerekir.
 
@@ -191,7 +191,7 @@ Kontrolleri gruplara ayırmak için kontrol akışa eklendikten sonra, kontrol �
 ![image](https://github.com/leventDgn/NodeRED_KNX_control/assets/35852515/f0a6e6ba-ab9f-4b2b-8db1-a035c17ceb52)
 
 
-## 8. Adım: Farklı Akışların Oluşturulması
+## 8. Adım: Farklı Akışlar Oluşturma
 
 Node-RED içerisindeki görsel programlama akışlarının daha okunabilir olması için farklı akış sayfaları ouşturulabilir. Akışlar farklı sayfalarda olsa da UI tarafında görünümde herhangi bir değişiklik olmaz. Yeni bir akış eklemek için MenüFlowsAdd menüsüne tıklanarak yeni bir akış oluşturulur.
 
