@@ -44,7 +44,7 @@ Güç Kaynağı	| Micro USB çıkışından güç alır.
 Ürün Boyutları ve Ağırlığı |	48mm x 46mm – 22gr
 
 
-# NodeRED
+## NodeRED
 
 Node-RED, IoT uygulamaları için tasarlanmış açık kaynaklı bir programlama aracıdır. Kullanım kolaylığı, esneklik ve çok yönlülük gibi bir dizi avantaj sunar.
 Node-RED'in ana faydalarından biri kullanım kolaylığıdır. Bu programlama aracı, kullanıcı dostu olacak şekilde tasarlanmıştır ve programlama deneyimi çok az olan veya hiç olmayan kişiler tarafından kullanılabilir. Node-RED, kullanıcıların yazılım bileşenlerini sürükleyip bırakmasına izin vererek karmaşık akışlar oluşturmayı kolaylaştıran görsel bir programlama arabirimi sağlar.
