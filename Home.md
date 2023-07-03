@@ -84,12 +84,6 @@ Kurulumu tamamlamış olduk. Konsol ekranımız aşağıdaki gibi görünüyor. 
 
 ![image](https://user-images.githubusercontent.com/35852515/235507479-83c7e22f-0644-4fa9-9956-ef270d3694dd.png)
 
-# Node-RED'i Orange Pi Zero'ya Kurmak
-Node-RED'i bir Orange Pi Zero'ya kurmak istiyorsanız, doğru yere geldiniz. Node-RED, cihazlarınız için kolay ve hızlı bir şekilde uygulamalar oluşturmanıza olanak tanıyan Nesnelerin İnterneti (IoT) için tasarlanmış açık kaynaklı bir programlama aracıdır. Bu yazımızda, Orange Pi Zero üzerinde Node-RED kurulum adımlarını izleyeceğiz.
-
-
-## Node-RED nedir?
-Node-RED, IoT uygulamaları için tasarlanmış akış tabanlı bir programlama aracıdır. Farklı görevleri gerçekleştiren önceden oluşturulmuş kod parçaları olan düğümleri bağlamayı ve yapılandırmayı kolaylaştıran web tarayıcısı tabanlı bir düzenleyici kullanır. Node-RED ile çok fazla kod yazmak zorunda kalmadan IoT cihazlarınız için hızlı bir şekilde prototip oluşturabilir ve uygulamalar geliştirebilirsiniz.
 
 ## Node-RED'i Orange Pi Zero'ya Kurmak
 Node-RED'i Orange Pi Zero'ya kurmak için şu adımları izlemeniz gerekir:
